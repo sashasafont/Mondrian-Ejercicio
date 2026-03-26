@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+#box {
+    width: 450px;
+    height: 500px;
+    margin: 0 auto;
+    margin-top: 10%;
+    background-color: #f8f9fa;
+    border: 10px solid black;
+}
+
+#boxamarillo {
+    width: 40%;
+    height: 175px;
+    float: right;
+    background-color: #f1c40f;
+    border-bottom: 10px solid black;
+}
+
+#boxrojo {
+    width: 60%;
+    height: 350px;
+    float: left;
+    background-color: rgb(227, 74, 48);
+    border-right: 10px solid black;
+    border-bottom: 10px solid black;
+}
+
+#boxblanco1 {
+    width: 21%;
+    height: 175px;
+    float: right;
+    background-color: #f8f9fa;
+    border-left: 10px solid black;
+    border-bottom: 10px solid black;
+}
+
+#boxblanco2 {
+    width: 19%;
+    height: 175px;
+    float: left;
+    background-color: #f8f9fa;
+    border-bottom: 10px solid black;
+}
+
+#boxnegro {
+    width: 30%;
+    height: 140px;
+    float: left;
+    background-color: rgb(0, 0, 0);
+}
+
+#boxblanco3 {
+    width: 30%;
+    height: 65px;
+    float: left;
+    background-color: #f8f9fa;
+    border-bottom: 10px solid black;
+    border-right: 10px solid black;
+}
+
+#boxblanco4 {
+    width: 40%;
+    height: 65px;
+    float: left;
+    background-color: #f8f9fa;
+    border-bottom: 10px solid black;
+}
+
+#boxblanco5 {
+    width: 30%;
+    height: 65px;
+    float: left;
+    background-color: #f8f9fa;
+    border-right: 10px solid black;
+}
+
+#boxazul {
+    width: 40%;
+    height: 65px;
+    float: left;
+    background-color: #294288;
+}
